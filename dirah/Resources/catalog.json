@@ -1,0 +1,2273 @@
+{
+  "regions": [
+    {
+      "id": "central",
+      "stamp": "Central",
+      "hero": "region_hero_central",
+      "name": {
+        "en": "Central Region",
+        "ar": "المنطقة الوسطى"
+      },
+      "tagline": {
+        "en": "The Heart of the Arabian Peninsula",
+        "ar": "قلب الجزيرة العربية"
+      },
+      "summary": {
+        "en": "Across Riyadh and Al-Qassim, mud-brick homes preserve the memory of Najd, while palm groves flourish in a land shaped by generations of hospitality. In Diriyah’s old lanes, ancient walls tell stories of the past, and the aroma of coffee fills welcoming gatherings. Discover timeless crafts, savor local flavors and experience the living spirit of central Arabia.",
+        "ar": "في الرياض والقصيم تحفظ البيوت الطينية ذاكرة نجد، وتزدهر بساتين النخيل في أرضٍ عُرفت بالكرم جيلًا بعد جيل. في أزقة الدرعية القديمة تروي الجدران حكايات الماضي، وتملأ رائحة القهوة المجالس. اكتشف حِرفًا عريقة، وتذوّق النكهات المحلية، وعِش روح وسط الجزيرة."
+      }
+    },
+    {
+      "id": "eastern",
+      "stamp": "Eastern",
+      "hero": "region_hero_eastern",
+      "name": {
+        "en": "Eastern Region",
+        "ar": "المنطقة الشرقية"
+      },
+      "tagline": {
+        "en": "Palm Oases and Pearling Shores",
+        "ar": "واحات النخيل وسواحل اللؤلؤ"
+      },
+      "summary": {
+        "en": "Along the Arabian Gulf, where generations once sailed in search of pearls, stories of the sea intertwine with the shade of ancient palms. In Al-Ahsa, freshwater springs nourish lush oases, traditional markets preserve skilled craftsmanship, and woven palm fronds carry a living heritage. Explore peaceful groves, wander coastal paths and savor the treasures of land and sea.",
+        "ar": "على ساحل الخليج العربي، حيث أبحرت الأجيال بحثًا عن اللؤلؤ، تتشابك حكايات البحر مع ظلال النخيل العتيقة. في الأحساء تروي العيون العذبة واحاتٍ خضراء، وتحفظ الأسواق القديمة مهارة الحرفيين، ويحمل خوص النخيل تراثًا حيًّا. تجوّل بين البساتين الهادئة، وامشِ على دروب الساحل، وتذوّق كنوز البر والبحر."
+      }
+    },
+    {
+      "id": "western",
+      "stamp": "Western",
+      "hero": "region_hero_western",
+      "name": {
+        "en": "Western Region",
+        "ar": "المنطقة الغربية"
+      },
+      "tagline": {
+        "en": "The Land of Revelation, the Soul of Hijaz",
+        "ar": "أرض الوحي وروح الحجاز"
+      },
+      "summary": {
+        "en": "Across Makkah and Madinah, the heritage of Hijaz lives along ancient routes traveled by pilgrims and merchants for centuries. Jeddah’s carved wooden rawashin overlook historic lanes, Taif roses perfume the mountain air, and AlUla’s sandstone preserves the traces of ancient civilizations. Wander traditional markets, explore local crafts and discover a land where cultures and stories have long intertwined.",
+        "ar": "في مكة المكرمة والمدينة المنورة يعيش تراث الحجاز على طرق قديمة سلكها الحجاج والتجار قرونًا. في جدة تطل الرواشين الخشبية على الأزقة التاريخية، وفي الطائف يعطّر الورد هواء الجبال، وفي العلا تحفظ الصخور آثار حضارات قديمة. تجوّل في الأسواق، واكتشف الحِرف المحلية، وتعرّف على أرض تلاقت فيها الثقافات والحكايات."
+      }
+    },
+    {
+      "id": "northern",
+      "stamp": "Northern",
+      "hero": "region_hero_northern",
+      "name": {
+        "en": "Northern Region",
+        "ar": "المنطقة الشمالية"
+      },
+      "tagline": {
+        "en": "Along Caravan Trails, Beneath the Stars",
+        "ar": "على دروب القوافل، تحت النجوم"
+      },
+      "summary": {
+        "en": "Across Hail, Tabuk, Al-Jouf and the Northern Borders, ancient engravings preserve the stories of early travelers, caravan routes cross vast deserts, and olive groves flourish on historic lands. From Jubbah’s rock art to Tabuk’s shores, follow the traces of old journeys, discover enduring traditions and find serenity beneath the north’s endless, star-filled skies.",
+        "ar": "في حائل وتبوك والجوف والحدود الشمالية تحفظ النقوش القديمة حكايات المسافرين الأوائل، وتعبر طرق القوافل الصحارى الواسعة، وتزدهر بساتين الزيتون على أرض عريقة. من نقوش جبة إلى شواطئ تبوك، تتبّع آثار الرحلات القديمة، واكتشف تقاليد باقية، واهدأ تحت سماء الشمال المليئة بالنجوم."
+      }
+    },
+    {
+      "id": "southern",
+      "stamp": "Southern",
+      "hero": "region_hero_southern",
+      "name": {
+        "en": "Southern Region",
+        "ar": "المنطقة الجنوبية"
+      },
+      "tagline": {
+        "en": "From Mountain Peaks to Red Sea Shores",
+        "ar": "من قمم الجبال إلى شواطئ البحر الأحمر"
+      },
+      "summary": {
+        "en": "Across Asir, Jazan, Al-Baha and Najran, green mountains shelter ancient stone villages, colorful Al-Qatt patterns adorn traditional homes, and Najran’s mud-brick towers preserve generations of heritage. From coffee-growing highlands to the shores of the Red Sea, discover ancestral crafts, wander scenic trails and savor the rich flavors and generous hospitality of southern Arabia.",
+        "ar": "في عسير وجازان والباحة ونجران تحتضن الجبال الخضراء قرىً حجرية قديمة، وتزيّن نقوش القط الملوّنة البيوت، وتحفظ قلاع نجران الطينية تراث الأجيال. من مرتفعات البن إلى شواطئ البحر الأحمر، اكتشف حِرف الأجداد، وامشِ في الدروب الجميلة، وتذوّق نكهات الجنوب وكرم أهله."
+      }
+    }
+  ],
+  "cities": [
+    {
+      "id": "riyadh",
+      "name": {
+        "en": "Riyadh",
+        "ar": "الرياض"
+      },
+      "region": "central",
+      "latitude": 24.7136,
+      "longitude": 46.6753
+    },
+    {
+      "id": "buraidah",
+      "name": {
+        "en": "Buraidah",
+        "ar": "بريدة"
+      },
+      "region": "central",
+      "latitude": 26.3592,
+      "longitude": 43.9818
+    },
+    {
+      "id": "jeddah",
+      "name": {
+        "en": "Jeddah",
+        "ar": "جدة"
+      },
+      "region": "western",
+      "latitude": 21.5433,
+      "longitude": 39.1728
+    },
+    {
+      "id": "makkah",
+      "name": {
+        "en": "Makkah",
+        "ar": "مكة"
+      },
+      "region": "western",
+      "latitude": 21.3891,
+      "longitude": 39.8579
+    },
+    {
+      "id": "madinah",
+      "name": {
+        "en": "Madinah",
+        "ar": "المدينة المنورة"
+      },
+      "region": "western",
+      "latitude": 24.5247,
+      "longitude": 39.5692
+    },
+    {
+      "id": "taif",
+      "name": {
+        "en": "Taif",
+        "ar": "الطائف"
+      },
+      "region": "western",
+      "latitude": 21.2703,
+      "longitude": 40.4158
+    },
+    {
+      "id": "alula",
+      "name": {
+        "en": "AlUla",
+        "ar": "العلا"
+      },
+      "region": "western",
+      "latitude": 26.6085,
+      "longitude": 37.9232
+    },
+    {
+      "id": "dammam",
+      "name": {
+        "en": "Dammam",
+        "ar": "الدمام"
+      },
+      "region": "eastern",
+      "latitude": 26.4207,
+      "longitude": 50.0888
+    },
+    {
+      "id": "khobar",
+      "name": {
+        "en": "Al Khobar",
+        "ar": "الخبر"
+      },
+      "region": "eastern",
+      "latitude": 26.2172,
+      "longitude": 50.1971
+    },
+    {
+      "id": "alahsa",
+      "name": {
+        "en": "Al-Ahsa",
+        "ar": "الأحساء"
+      },
+      "region": "eastern",
+      "latitude": 25.383,
+      "longitude": 49.586
+    },
+    {
+      "id": "hail",
+      "name": {
+        "en": "Hail",
+        "ar": "حائل"
+      },
+      "region": "northern",
+      "latitude": 27.5114,
+      "longitude": 41.7208
+    },
+    {
+      "id": "tabuk",
+      "name": {
+        "en": "Tabuk",
+        "ar": "تبوك"
+      },
+      "region": "northern",
+      "latitude": 28.3838,
+      "longitude": 36.555
+    },
+    {
+      "id": "sakaka",
+      "name": {
+        "en": "Sakaka",
+        "ar": "سكاكا"
+      },
+      "region": "northern",
+      "latitude": 29.9697,
+      "longitude": 40.2064
+    },
+    {
+      "id": "abha",
+      "name": {
+        "en": "Abha",
+        "ar": "أبها"
+      },
+      "region": "southern",
+      "latitude": 18.2164,
+      "longitude": 42.5053
+    },
+    {
+      "id": "jazan",
+      "name": {
+        "en": "Jazan",
+        "ar": "جازان"
+      },
+      "region": "southern",
+      "latitude": 16.8892,
+      "longitude": 42.5511
+    },
+    {
+      "id": "najran",
+      "name": {
+        "en": "Najran",
+        "ar": "نجران"
+      },
+      "region": "southern",
+      "latitude": 17.5656,
+      "longitude": 44.2289
+    },
+    {
+      "id": "albaha",
+      "name": {
+        "en": "Al-Baha",
+        "ar": "الباحة"
+      },
+      "region": "southern",
+      "latitude": 20.0129,
+      "longitude": 41.4677
+    }
+  ],
+  "challenges": [
+    {
+      "id": "central1",
+      "region": "central",
+      "kind": "outing",
+      "minutes": 60,
+      "energy": "medium",
+      "image": "central_atTuraif_cover",
+      "postmark": {
+        "title": {
+          "en": "AT-TURAIF",
+          "ar": "الطريف"
+        },
+        "place": {
+          "en": "DIRIYAH",
+          "ar": "الدرعية"
+        }
+      },
+      "title": {
+        "en": "Secrets of At-Turaif",
+        "ar": "أسرار الطريف"
+      },
+      "summary": {
+        "en": "Explore the historic At-Turaif district in Diriyah, discover Najdi architecture, and connect with the heritage of the First Saudi State.",
+        "ar": "استكشف حي الطريف التاريخي في الدرعية، واكتشف العمارة النجدية، وتعرّف على تراث الدولة السعودية الأولى."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Discover At-Turaif",
+            "ar": "اكتشف الطريف"
+          },
+          "text": {
+            "en": "Begin your visit at At-Turaif in Diriyah. Discover its history, its importance as the heart of the First Saudi State, and its recognition as a UNESCO World Heritage Site.",
+            "ar": "ابدأ زيارتك في حي الطريف بالدرعية. تعرّف على تاريخه، وأهميته قلبًا للدولة السعودية الأولى، وتسجيله موقعًا للتراث العالمي في اليونسكو."
+          }
+        },
+        {
+          "title": {
+            "en": "Explore the Historic Pathways",
+            "ar": "تجوّل في الممرات التاريخية"
+          },
+          "text": {
+            "en": "Walk through the historic pathways and enjoy the mudbrick buildings and traditional alleys. Notice the beauty of Najdi architecture as you explore.",
+            "ar": "امشِ في الممرات التاريخية واستمتع بالمباني الطينية والأزقة القديمة، وتأمّل جمال العمارة النجدية."
+          }
+        },
+        {
+          "title": {
+            "en": "Discover Najdi Architecture",
+            "ar": "اكتشف العمارة النجدية"
+          },
+          "text": {
+            "en": "Look closely at traditional wooden doors, mudbrick walls, and geometric decorations. Discover how Najdi architecture reflects the region's environment and cultural identity.",
+            "ar": "تأمّل الأبواب الخشبية التقليدية والجدران الطينية والزخارف الهندسية، واكتشف كيف تعكس العمارة النجدية بيئة المنطقة وهويتها."
+          }
+        },
+        {
+          "title": {
+            "en": "Enjoy the Moment",
+            "ar": "استمتع باللحظة"
+          },
+          "text": {
+            "en": "Find a peaceful place to appreciate the atmosphere of At-Turaif. Observe the historic buildings and imagine the stories and events these walls have witnessed.",
+            "ar": "اختر مكانًا هادئًا لتعيش أجواء الطريف. تأمّل المباني التاريخية، وتخيّل الحكايات والأحداث التي شهدتها هذه الجدران."
+          }
+        }
+      ],
+      "place": {
+        "en": "Diriyah, Riyadh",
+        "ar": "الدرعية، الرياض"
+      }
+    },
+    {
+      "id": "central2",
+      "region": "central",
+      "kind": "craft",
+      "minutes": 45,
+      "energy": "low",
+      "image": "central_najdiPatterns_cover",
+      "postmark": {
+        "title": {
+          "en": "PATTERNS",
+          "ar": "نقوش"
+        },
+        "place": {
+          "en": "NAJD",
+          "ar": "نجد"
+        }
+      },
+      "title": {
+        "en": "Patterns of Najd",
+        "ar": "نقوش نجد"
+      },
+      "summary": {
+        "en": "Discover the colors and geometric patterns of traditional Najdi doors, then create your own miniature heritage-inspired door at home.",
+        "ar": "اكتشف ألوان الأبواب النجدية ونقوشها الهندسية، ثم اصنع بابك التراثي المصغّر في البيت."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Discover Najdi Patterns",
+            "ar": "اكتشف النقوش النجدية"
+          },
+          "text": {
+            "en": "Explore traditional Najdi doors and their colorful geometric decorations. Choose a pattern that inspires your own miniature door design.",
+            "ar": "تأمّل الأبواب النجدية التقليدية وزخارفها الهندسية الملوّنة، واختر نقشًا يلهم تصميم بابك المصغّر."
+          }
+        },
+        {
+          "title": {
+            "en": "Build Your Mini Door",
+            "ar": "اصنع بابك المصغّر"
+          },
+          "text": {
+            "en": "Prepare cardboard, a ruler, a pencil, scissors, and coloring materials. Cut the cardboard into a door shape, then draw its frame and main sections.",
+            "ar": "جهّز كرتونًا ومسطرة وقلم رصاص ومقصًا وألوانًا. قصّ الكرتون على شكل باب، ثم ارسم إطاره وأجزاءه الرئيسية."
+          }
+        },
+        {
+          "title": {
+            "en": "Paint Your Heritage",
+            "ar": "لوّن تراثك"
+          },
+          "text": {
+            "en": "Color your miniature door and decorate it with triangles, lines, and geometric patterns inspired by traditional Najdi doors.",
+            "ar": "لوّن بابك المصغّر وزيّنه بمثلثات وخطوط ونقوش هندسية مستوحاة من الأبواب النجدية."
+          }
+        },
+        {
+          "title": {
+            "en": "Show Your Creation",
+            "ar": "اعرض ما صنعته"
+          },
+          "text": {
+            "en": "Add the finishing touches to your miniature Najdi door. Display it in your room or give it to someone special as a handmade heritage gift.",
+            "ar": "أضف اللمسات الأخيرة لبابك النجدي المصغّر، واعرضه في غرفتك أو أهده لشخص عزيز هديةً تراثية من صنع يدك."
+          }
+        }
+      ]
+    },
+    {
+      "id": "central3",
+      "region": "central",
+      "kind": "outing",
+      "minutes": 45,
+      "energy": "low",
+      "image": "central_palmToDate_cover",
+      "postmark": {
+        "title": {
+          "en": "PALM",
+          "ar": "نخلة"
+        },
+        "place": {
+          "en": "QASSIM",
+          "ar": "القصيم"
+        }
+      },
+      "title": {
+        "en": "From Palm to Date",
+        "ar": "من النخلة إلى التمرة"
+      },
+      "summary": {
+        "en": "Explore the date palm heritage of Al Qassim, learn how dates grow, discover local varieties, and enjoy a traditional Saudi hospitality experience.",
+        "ar": "اكتشف تراث النخيل في القصيم، وتعرّف على مراحل نمو التمر وأصنافه المحلية، واستمتع بتجربة ضيافة سعودية."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Meet the Palm",
+            "ar": "تعرّف على النخلة"
+          },
+          "text": {
+            "en": "Visit a palm farm that welcomes visitors or a heritage event in Al Qassim. Learn why palm trees are important and discover traditional uses of palm leaves, such as making baskets and mats.",
+            "ar": "زُر مزرعة نخيل تستقبل الزوار، أو فعالية تراثية في القصيم. تعرّف على أهمية النخلة، واكتشف الاستخدامات التقليدية لسعفها مثل صنع السلال والحُصر."
+          }
+        },
+        {
+          "title": {
+            "en": "The Journey of a Date",
+            "ar": "رحلة التمرة"
+          },
+          "text": {
+            "en": "Discover the stages of date growth and learn the difference between fresh rutab and dried dates. Explore how farmers care for palm trees and harvest their fruit.",
+            "ar": "اكتشف مراحل نمو التمر، والفرق بين الرطب والتمر المجفف، وتعرّف على كيف يعتني المزارعون بالنخيل ويجنون ثمرها."
+          }
+        },
+        {
+          "title": {
+            "en": "Taste the Heritage",
+            "ar": "تذوّق التراث"
+          },
+          "text": {
+            "en": "Discover Saudi date varieties such as Sukkari, Sagai, and Khalas. If tasting is available, compare their flavors and textures and choose your favorite.",
+            "ar": "تعرّف على أصناف التمور السعودية مثل السكري والصقعي والخلاص. وإن أُتيح التذوق، قارن بين نكهاتها وقوامها واختر المفضل لديك."
+          }
+        },
+        {
+          "title": {
+            "en": "Share the Sweetness",
+            "ar": "شارك الحلاوة"
+          },
+          "text": {
+            "en": "End your experience with Saudi hospitality. Enjoy dates and Saudi coffee if available, and share an interesting fact you learned about palm trees with family or friends.",
+            "ar": "اختم تجربتك بالضيافة السعودية: استمتع بالتمر والقهوة السعودية إن توفرت، وشارك أهلك أو أصدقاءك معلومة طريفة تعلمتها عن النخيل."
+          }
+        }
+      ],
+      "place": {
+        "en": "Al-Qassim",
+        "ar": "القصيم"
+      }
+    },
+    {
+      "id": "central4",
+      "region": "central",
+      "kind": "craft",
+      "minutes": 50,
+      "energy": "low",
+      "image": "central_saduThreads_cover",
+      "postmark": {
+        "title": {
+          "en": "SADU",
+          "ar": "سدو"
+        },
+        "place": {
+          "en": "NAJD",
+          "ar": "نجد"
+        }
+      },
+      "title": {
+        "en": "Threads of Sadu",
+        "ar": "خيوط السدو"
+      },
+      "summary": {
+        "en": "Discover the traditional art of Al Sadu weaving and create a colorful handmade bookmark inspired by Saudi geometric patterns.",
+        "ar": "اكتشف فن حياكة السدو التقليدي، واصنع فاصل كتاب ملوّنًا بيدك مستوحى من النقوش الهندسية السعودية."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Discover Al Sadu",
+            "ar": "اكتشف السدو"
+          },
+          "text": {
+            "en": "Learn about Al Sadu weaving and explore its traditional geometric patterns and colors. Choose two or three yarn colors for your handmade bookmark.",
+            "ar": "تعرّف على حياكة السدو ونقوشها الهندسية وألوانها التقليدية، واختر لونين أو ثلاثة من الغزل لفاصل كتابك."
+          }
+        },
+        {
+          "title": {
+            "en": "Prepare Your Loom",
+            "ar": "جهّز النول"
+          },
+          "text": {
+            "en": "Cut a rectangular piece of cardboard and make small matching notches along the top and bottom edges. Stretch vertical yarn threads between the notches to create a simple loom.",
+            "ar": "قصّ قطعة كرتون مستطيلة، واعمل حزوزًا صغيرة متقابلة على حافتيها العليا والسفلى. ثم شدّ خيوط الغزل عموديًا بين الحزوز لتصنع نولًا بسيطًا."
+          }
+        },
+        {
+          "title": {
+            "en": "Weave Your Pattern",
+            "ar": "انسج نقشتك"
+          },
+          "text": {
+            "en": "Pass a colored yarn thread over and under the vertical threads, alternating as you go. Repeat row by row and change colors to create stripes inspired by Al Sadu.",
+            "ar": "مرّر خيطًا ملوّنًا فوق الخيوط العمودية وتحتها بالتناوب. كرّر صفًا بعد صف، وغيّر الألوان لتصنع خطوطًا مستوحاة من السدو."
+          }
+        },
+        {
+          "title": {
+            "en": "Finish Your Bookmark",
+            "ar": "أنهِ فاصلك"
+          },
+          "text": {
+            "en": "Secure the yarn ends and carefully remove your woven piece from the cardboard loom. Use it as a bookmark or give it to someone as a handmade gift.",
+            "ar": "ثبّت أطراف الخيوط، وانزع قطعتك المنسوجة من نول الكرتون بحذر. واستخدمها فاصلًا لكتابك، أو أهدها لشخص عزيز."
+          }
+        }
+      ]
+    },
+    {
+      "id": "central5",
+      "region": "central",
+      "kind": "craft",
+      "minutes": 50,
+      "energy": "low",
+      "image": "central_haneeni_cover",
+      "postmark": {
+        "title": {
+          "en": "HANEENI",
+          "ar": "حنيني"
+        },
+        "place": {
+          "en": "NAJD",
+          "ar": "نجد"
+        }
+      },
+      "title": {
+        "en": "The Taste of Najd",
+        "ar": "طعم نجد"
+      },
+      "summary": {
+        "en": "Bring Saudi heritage into your kitchen by preparing traditional Najdi Haneeni, then share this comforting dish with family or friends.",
+        "ar": "أدخل التراث السعودي مطبخك بتحضير الحنيني النجدي، وشارك هذا الطبق الدافئ أهلك أو أصدقاءك."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Get Ready to Cook",
+            "ar": "استعد للطبخ"
+          },
+          "text": {
+            "en": "Prepare the ingredients for Haneeni, including dates, traditional bread, and ghee. Gather a mixing bowl, spoon, and cooking utensils before you begin.",
+            "ar": "جهّز مكونات الحنيني: التمر، والخبز التقليدي، والسمن. وجهّز وعاء الخلط والملعقة وأدوات الطبخ قبل أن تبدأ."
+          }
+        },
+        {
+          "title": {
+            "en": "Start Making Haneeni",
+            "ar": "ابدأ الحنيني"
+          },
+          "text": {
+            "en": "Remove the pits from the dates and crumble the bread into small pieces. Begin combining the ingredients with ghee to create the base of your Haneeni.",
+            "ar": "انزع النوى من التمر، وفتّت الخبز قطعًا صغيرة، ثم ابدأ بخلط المكونات مع السمن لتصنع قاعدة الحنيني."
+          }
+        },
+        {
+          "title": {
+            "en": "Bring It All Together",
+            "ar": "اجمعها معًا"
+          },
+          "text": {
+            "en": "Continue mixing and gently warming the ingredients as needed until the bread, dates, and ghee come together into a soft, thick mixture. Ask an adult for help when using heat.",
+            "ar": "استمر في الخلط والتسخين الخفيف عند الحاجة حتى يتماسك الخبز والتمر والسمن في خليط طري كثيف. واستعن بشخص بالغ عند استخدام الحرارة."
+          }
+        },
+        {
+          "title": {
+            "en": "Share the Taste",
+            "ar": "شارك الطعم"
+          },
+          "text": {
+            "en": "Serve your freshly prepared Haneeni in a sharing dish. Enjoy it with family or friends, and celebrate the warmth of traditional Najdi hospitality.",
+            "ar": "قدّم الحنيني في صحن للمشاركة، واستمتع به مع أهلك أو أصدقائك، واحتفِ بدفء الضيافة النجدية."
+          }
+        }
+      ]
+    },
+    {
+      "id": "east1",
+      "region": "eastern",
+      "kind": "craft",
+      "minutes": 45,
+      "energy": "low",
+      "image": "CH1-Eastern",
+      "postmark": {
+        "title": {
+          "en": "KHOOS",
+          "ar": "خوص"
+        },
+        "place": {
+          "en": "AL-AHSA",
+          "ar": "الأحساء"
+        }
+      },
+      "title": {
+        "en": "Traditional Khoos Weaving",
+        "ar": "حياكة الخوص التقليدية"
+      },
+      "summary": {
+        "en": "An experience of crafting a traditional palm frond piece like a coaster or a hand fan.",
+        "ar": "جرّب صنع قطعة تراثية من خوص النخيل، مثل قاعدة كوب أو مهفّة."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Preparation & Gear",
+            "ar": "التجهيز والأدوات"
+          },
+          "text": {
+            "en": "Required Tools: Dried palm strips slightly dampened with water, scissors, and a holding clip. Tips: Spray strips lightly with water to prevent snapping.",
+            "ar": "الأدوات: شرائح خوص مجففة مبللة قليلًا، ومقص، ومشبك للتثبيت. نصيحة: رشّ الشرائح بقليل من الماء حتى لا تنكسر."
+          }
+        },
+        {
+          "title": {
+            "en": "Arranging Bases",
+            "ar": "ترتيب القاعدة"
+          },
+          "text": {
+            "en": "Arrange parallel palm strips and secure them at the center to begin the basket weave.",
+            "ar": "رتّب شرائح الخوص متوازية وثبّتها من المنتصف لتبدأ الضفيرة."
+          }
+        },
+        {
+          "title": {
+            "en": "Weaving & Finishing",
+            "ar": "الحياكة والتشطيب"
+          },
+          "text": {
+            "en": "Interlace alternating strips over and under each other in a consistent pattern until formed, then trim excess ends.",
+            "ar": "مرّر الشرائح فوق بعضها وتحتها بنمط ثابت حتى تتشكل القطعة، ثم قصّ الأطراف الزائدة."
+          }
+        },
+        {
+          "title": {
+            "en": "Completion",
+            "ar": "الختام"
+          },
+          "text": {
+            "en": "Keep your handcrafted heritage palm piece as a warm memory and share it with loved ones.",
+            "ar": "احتفظ بقطعتك المصنوعة بيدك ذكرى دافئة، وشاركها مع أحبابك."
+          }
+        }
+      ]
+    },
+    {
+      "id": "east2",
+      "region": "eastern",
+      "kind": "craft",
+      "minutes": 40,
+      "energy": "low",
+      "image": "CH2-Eastern",
+      "postmark": {
+        "title": {
+          "en": "ENGRAVING",
+          "ar": "نقش"
+        },
+        "place": {
+          "en": "AL-AHSA",
+          "ar": "الأحساء"
+        }
+      },
+      "title": {
+        "en": "Ahsa Jewelry Engraving Art",
+        "ar": "فن نقش حُليّ الأحساء"
+      },
+      "summary": {
+        "en": "Simulating traditional heritage jewelry patterns on a flexible metal sheet.",
+        "ar": "حاكِ نقوش الحُليّ التراثية على صفيحة معدنية مرنة."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Preparation & Gear",
+            "ar": "التجهيز والأدوات"
+          },
+          "text": {
+            "en": "Required Tools: Flexible aluminum sheet, fine stylus tool, and a soft foam base. Tips: Secure the metal firmly and apply gentle, steady pressure.",
+            "ar": "الأدوات: صفيحة ألمنيوم مرنة، وقلم نقش رفيع، وقاعدة إسفنجية ناعمة. نصيحة: ثبّت الصفيحة جيدًا واضغط بلطف وثبات."
+          }
+        },
+        {
+          "title": {
+            "en": "Sketching Design",
+            "ar": "رسم التصميم"
+          },
+          "text": {
+            "en": "Sketch a traditional heritage pattern inspired by old jewelry (like Al-Maq'ad or crescent) on paper as a preliminary draft.",
+            "ar": "ارسم على ورقة نقشًا تراثيًا مستوحى من الحُليّ القديمة، مثل المقعد أو الهلال، كمسودة أولى."
+          }
+        },
+        {
+          "title": {
+            "en": "Embossing",
+            "ar": "النقش البارز"
+          },
+          "text": {
+            "en": "Place the metal over the foam and trace the sketch with gentle stylus pressure to achieve raised lines.",
+            "ar": "ضع الصفيحة فوق الإسفنج وتتبّع الرسم بالقلم بضغط خفيف حتى تظهر الخطوط بارزة."
+          }
+        },
+        {
+          "title": {
+            "en": "Completion",
+            "ar": "الختام"
+          },
+          "text": {
+            "en": "Take a beautiful photo of your artwork under proper lighting to remain a special memory and share with close ones.",
+            "ar": "صوّر قطعتك في إضاءة جميلة لتبقى ذكرى مميزة، وشاركها مع المقرّبين."
+          }
+        }
+      ]
+    },
+    {
+      "id": "east3",
+      "region": "eastern",
+      "kind": "craft",
+      "minutes": 50,
+      "energy": "medium",
+      "image": "CH3-Eastern",
+      "postmark": {
+        "title": {
+          "en": "DOORS",
+          "ar": "أبواب"
+        },
+        "place": {
+          "en": "EASTERN",
+          "ar": "الشرقية"
+        }
+      },
+      "title": {
+        "en": "Reviving Eastern Door Motifs",
+        "ar": "إحياء نقوش الأبواب الشرقية"
+      },
+      "summary": {
+        "en": "Painting and decorating traditional door and window patterns on a wooden board.",
+        "ar": "لوّن وزخرف نقوش الأبواب والنوافذ التقليدية على لوح خشبي."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Preparation & Gear",
+            "ar": "التجهيز والأدوات"
+          },
+          "text": {
+            "en": "Required Tools: Small wooden board, acrylic paints, fine brush, and a pencil. Tips: Let the base coat dry completely and use a ruler to align lines.",
+            "ar": "الأدوات: لوح خشبي صغير، وألوان أكريليك، وفرشاة رفيعة، وقلم رصاص. نصيحة: اترك طبقة الأساس تجف تمامًا، واستخدم مسطرة لضبط الخطوط."
+          }
+        },
+        {
+          "title": {
+            "en": "Initial Sketching",
+            "ar": "الرسم الأولي"
+          },
+          "text": {
+            "en": "Lightly draft the architectural details of Eastern door motifs onto the wooden surface using a pencil.",
+            "ar": "ارسم بخفة بقلم الرصاص تفاصيل نقوش الأبواب الشرقية على سطح الخشب."
+          }
+        },
+        {
+          "title": {
+            "en": "Painting & Detailing",
+            "ar": "التلوين والتفاصيل"
+          },
+          "text": {
+            "en": "Fill shapes with colors and outline heritage motifs with a fine brush to mimic vintage doors.",
+            "ar": "املأ الأشكال بالألوان، وحدّد النقوش بالفرشاة الرفيعة لتشبه الأبواب القديمة."
+          }
+        },
+        {
+          "title": {
+            "en": "Completion",
+            "ar": "الختام"
+          },
+          "text": {
+            "en": "Once paint dries, enjoy your wooden piece to brighten your space as a unique memory and share its photo with loved ones.",
+            "ar": "بعد أن تجف الألوان، زيّن بها مكانك ذكرى مميزة، وشارك صورتها مع أحبابك."
+          }
+        }
+      ]
+    },
+    {
+      "id": "east4",
+      "region": "eastern",
+      "kind": "outing",
+      "minutes": 60,
+      "energy": "high",
+      "image": "CH4-Eastern",
+      "postmark": {
+        "title": {
+          "en": "TAROUT",
+          "ar": "تاروت"
+        },
+        "place": {
+          "en": "AL-QATIF",
+          "ar": "القطيف"
+        }
+      },
+      "title": {
+        "en": "Exploring Tarout Castle & Al-Deyrah Alleyways",
+        "ar": "استكشاف قلعة تاروت وأزقة الديرة"
+      },
+      "summary": {
+        "en": "A field walking challenge through the historic Al-Deyrah alleyways leading to Tarout Castle.",
+        "ar": "مشي ميداني في أزقة حي الديرة التاريخي وصولًا إلى قلعة تاروت."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Preparation & Gear",
+            "ar": "التجهيز والأدوات"
+          },
+          "text": {
+            "en": "Required Tools: Comfortable walking shoes, smartphone, and water bottle. Tips: Best to start in the afternoon and stick to designated paths.",
+            "ar": "الأدوات: حذاء مريح للمشي، وجوالك، وقارورة ماء. نصيحة: الأفضل أن تبدأ العصر، وأن تلتزم بالمسارات المحددة."
+          }
+        },
+        {
+          "title": {
+            "en": "The Entrance",
+            "ar": "المدخل"
+          },
+          "text": {
+            "en": "Head to the main entrance of Al-Deyrah heritage district and follow the walking trail toward the hill slope.",
+            "ar": "توجّه إلى المدخل الرئيسي لحي الديرة التراثي، واتبع مسار المشي نحو منحدر التل."
+          }
+        },
+        {
+          "title": {
+            "en": "The Climb",
+            "ar": "الصعود"
+          },
+          "text": {
+            "en": "Gradually ascend through narrow alleyways and traditional stone structures until reaching the plaza facing the castle.",
+            "ar": "اصعد تدريجيًا بين الأزقة الضيقة والمباني الحجرية القديمة حتى تصل إلى الساحة المقابلة للقلعة."
+          }
+        },
+        {
+          "title": {
+            "en": "Completion",
+            "ar": "الختام"
+          },
+          "text": {
+            "en": "Take a memorable photo in front of Tarout Castle walls to keep as a cherished memory and share with loved ones.",
+            "ar": "التقط صورة أمام أسوار قلعة تاروت لتبقى ذكرى عزيزة، وشاركها مع أحبابك."
+          }
+        }
+      ],
+      "place": {
+        "en": "Tarout, Al-Qatif",
+        "ar": "تاروت، القطيف"
+      }
+    },
+    {
+      "id": "east5",
+      "region": "eastern",
+      "kind": "outing",
+      "minutes": 75,
+      "energy": "medium",
+      "image": "CH5-Eastern",
+      "postmark": {
+        "title": {
+          "en": "QAYSARIYAH",
+          "ar": "القيصرية"
+        },
+        "place": {
+          "en": "HOFUF",
+          "ar": "الهفوف"
+        }
+      },
+      "title": {
+        "en": "Al-Qaysariyah Market & Ibrahim Palace",
+        "ar": "سوق القيصرية وقصر إبراهيم"
+      },
+      "summary": {
+        "en": "A heritage walking trail between the corridors of Al-Qaysariyah Market and Ibrahim Palace in Al-Ahsa.",
+        "ar": "مسار مشي تراثي بين ممرات سوق القيصرية وقصر إبراهيم في الأحساء."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Preparation & Gear",
+            "ar": "التجهيز والأدوات"
+          },
+          "text": {
+            "en": "Required Tools: Comfortable walking shoes, maps app, and smartphone. Tips: Start in the morning or near sunset and respect heritage site rules.",
+            "ar": "الأدوات: حذاء مريح للمشي، وتطبيق خرائط، وجوالك. نصيحة: ابدأ صباحًا أو قرب الغروب، واحترم أنظمة المواقع التراثية."
+          }
+        },
+        {
+          "title": {
+            "en": "The Start",
+            "ar": "البداية"
+          },
+          "text": {
+            "en": "Walk through the traditional corridors of Al-Qaysariyah Market built from mud and sandal wood.",
+            "ar": "امشِ في ممرات سوق القيصرية التقليدية المبنية من الطين وخشب الصندل."
+          }
+        },
+        {
+          "title": {
+            "en": "The Journey",
+            "ar": "الرحلة"
+          },
+          "text": {
+            "en": "Continue the walking trail toward Al-Koot district until reaching the outer walls surrounding Ibrahim Palace.",
+            "ar": "أكمل المسار نحو حي الكوت حتى تصل إلى الأسوار الخارجية لقصر إبراهيم."
+          }
+        },
+        {
+          "title": {
+            "en": "Completion",
+            "ar": "الختام"
+          },
+          "text": {
+            "en": "Capture moments beside these ancient landmarks to preserve among your memories and share with loved ones.",
+            "ar": "التقط لحظاتك بجانب هذه المعالم العريقة لتحفظها في ذكرياتك، وشاركها مع أحبابك."
+          }
+        }
+      ],
+      "place": {
+        "en": "Al-Hofuf, Al-Ahsa",
+        "ar": "الهفوف، الأحساء"
+      }
+    },
+    {
+      "id": "west1",
+      "region": "western",
+      "kind": "outing",
+      "minutes": 120,
+      "energy": "high",
+      "image": "CH1-Western",
+      "postmark": {
+        "title": {
+          "en": "JABAL AL-NOUR",
+          "ar": "جبل النور"
+        },
+        "place": {
+          "en": "MAKKAH",
+          "ar": "مكة"
+        }
+      },
+      "title": {
+        "en": "Watch Sunrise from Jabal Al-Nour",
+        "ar": "شروق الشمس من جبل النور"
+      },
+      "summary": {
+        "en": "Climb the mountain of Hira Cave, where the first revelation came, and watch Makkah wake up below you.",
+        "ar": "اصعد جبل غار حراء حيث نزل الوحي أول مرة، وشاهد مكة تستيقظ تحتك."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Get Ready",
+            "ar": "استعد"
+          },
+          "text": {
+            "en": "Wear comfortable shoes, bring water and a small light, and reach the trail before sunrise. Going with a friend is safer.",
+            "ar": "البس حذاءً مريحًا، وخذ ماءً وإضاءة صغيرة، واوصل بداية المسار قبل الشروق. الذهاب مع رفيق أكثر أمانًا."
+          }
+        },
+        {
+          "title": {
+            "en": "Climb at Your Pace",
+            "ar": "اصعد على راحتك"
+          },
+          "text": {
+            "en": "Take the steps slowly and stop to rest whenever you need to.",
+            "ar": "اطلع الدرج بهدوء، وارتح متى ما احتجت."
+          }
+        },
+        {
+          "title": {
+            "en": "Watch the Light",
+            "ar": "شاهد النور"
+          },
+          "text": {
+            "en": "Find a safe spot and watch the first light spread over Makkah.",
+            "ar": "اختر مكانًا آمنًا وشاهد أول خيوط الضوء تنتشر فوق مكة."
+          }
+        },
+        {
+          "title": {
+            "en": "Keep the Moment",
+            "ar": "احفظ اللحظة"
+          },
+          "text": {
+            "en": "Take a photo of the sunrise, or write one line about how it felt.",
+            "ar": "صوّر الشروق، أو اكتب سطرًا واحدًا عن شعورك."
+          }
+        }
+      ],
+      "place": {
+        "en": "Makkah",
+        "ar": "مكة المكرمة"
+      }
+    },
+    {
+      "id": "west2",
+      "region": "western",
+      "kind": "outing",
+      "minutes": 60,
+      "energy": "low",
+      "image": "CH2-Western",
+      "postmark": {
+        "title": {
+          "en": "QUBA",
+          "ar": "قباء"
+        },
+        "place": {
+          "en": "MADINAH",
+          "ar": "المدينة"
+        }
+      },
+      "title": {
+        "en": "Walk to Quba Mosque",
+        "ar": "المشي إلى مسجد قباء"
+      },
+      "summary": {
+        "en": "Quba was the first mosque built in Islam, and the Prophet ﷺ used to visit it. Follow his way with a calm walk.",
+        "ar": "قباء أول مسجد بُني في الإسلام، وكان النبي ﷺ يزوره. سِر على خطاه في مشية هادئة."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Pick Your Start",
+            "ar": "اختر نقطة البداية"
+          },
+          "text": {
+            "en": "Choose a starting point on the Quba walkway. Early morning or after Asr is cooler.",
+            "ar": "اختر نقطة على ممشى قباء. الصباح الباكر أو بعد العصر أبرد."
+          }
+        },
+        {
+          "title": {
+            "en": "Walk Slowly",
+            "ar": "امشِ بهدوء"
+          },
+          "text": {
+            "en": "Walk toward Quba Mosque and notice the palm trees and the old Madinah around you.",
+            "ar": "امشِ نحو مسجد قباء، وتأمّل النخيل والمدينة القديمة حولك."
+          }
+        },
+        {
+          "title": {
+            "en": "A Quiet Moment",
+            "ar": "لحظة هدوء"
+          },
+          "text": {
+            "en": "When you arrive, pray two rak‘ahs in Quba Mosque.",
+            "ar": "إذا وصلت، صلِّ ركعتين في مسجد قباء."
+          }
+        },
+        {
+          "title": {
+            "en": "Keep the Moment",
+            "ar": "احفظ اللحظة"
+          },
+          "text": {
+            "en": "Write down one thing you felt on the walk, so you remember this visit.",
+            "ar": "اكتب شيئًا واحدًا شعرت به في المشي، لتتذكر هذه الزيارة."
+          }
+        }
+      ],
+      "place": {
+        "en": "Madinah",
+        "ar": "المدينة المنورة"
+      }
+    },
+    {
+      "id": "west3",
+      "region": "western",
+      "kind": "craft",
+      "minutes": 45,
+      "energy": "low",
+      "image": "CH3-Western",
+      "postmark": {
+        "title": {
+          "en": "THULUTH",
+          "ar": "الثلث"
+        },
+        "place": {
+          "en": "MAKKAH",
+          "ar": "مكة"
+        }
+      },
+      "title": {
+        "en": "Write Thuluth in Ten Tries",
+        "ar": "اكتب بخط الثلث في عشر محاولات"
+      },
+      "summary": {
+        "en": "Thuluth is the script woven into the Kaaba’s Kiswah in Makkah. Pick one word and watch your hand improve in ten tries.",
+        "ar": "الثلث هو الخط المنسوج في كسوة الكعبة بمكة. اختر كلمة وشاهد يدك تتحسن في عشر محاولات."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Get Your Tools",
+            "ar": "جهّز أدواتك"
+          },
+          "text": {
+            "en": "Grab paper and a pen. A calligraphy pen with a flat tip works even better.",
+            "ar": "خذ ورقة وقلمًا. قلم الخط ذو الرأس العريض أفضل."
+          }
+        },
+        {
+          "title": {
+            "en": "Pick a Word",
+            "ar": "اختر كلمة"
+          },
+          "text": {
+            "en": "Find a short word written in Thuluth that you like, and keep it in front of you.",
+            "ar": "اختر كلمة قصيرة مكتوبة بخط الثلث تعجبك، وضعها أمامك."
+          }
+        },
+        {
+          "title": {
+            "en": "Write It Ten Times",
+            "ar": "اكتبها عشر مرات"
+          },
+          "text": {
+            "en": "Copy the word ten times. Each time, fix one small detail.",
+            "ar": "انسخ الكلمة عشر مرات، وصحّح في كل مرة تفصيلًا صغيرًا."
+          }
+        },
+        {
+          "title": {
+            "en": "See Your Progress",
+            "ar": "شاهد تقدّمك"
+          },
+          "text": {
+            "en": "Put your first and tenth tries side by side and take a photo. Next time, try a new word.",
+            "ar": "ضع المحاولة الأولى بجانب العاشرة وصوّرهما. في المرة القادمة جرّب كلمة جديدة."
+          }
+        }
+      ]
+    },
+    {
+      "id": "west4",
+      "region": "western",
+      "kind": "outing",
+      "minutes": 60,
+      "energy": "medium",
+      "image": "CH4-Western",
+      "postmark": {
+        "title": {
+          "en": "AL-BALAD",
+          "ar": "البلد"
+        },
+        "place": {
+          "en": "JEDDAH",
+          "ar": "جدة"
+        }
+      },
+      "title": {
+        "en": "Walk Historic Jeddah",
+        "ar": "امشِ في جدة التاريخية"
+      },
+      "summary": {
+        "en": "Al-Balad is a UNESCO World Heritage Site, with coral-stone houses and carved wooden windows called rawasheen.",
+        "ar": "البلد موقع تراث عالمي في اليونسكو، فيه بيوت من الحجر المنقبي ونوافذ خشبية منحوتة اسمها الرواشين."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Get Ready",
+            "ar": "استعد"
+          },
+          "text": {
+            "en": "Go in the late afternoon when it’s cooler, and wear comfortable shoes.",
+            "ar": "روح العصر لما يبرد الجو، والبس حذاءً مريحًا."
+          }
+        },
+        {
+          "title": {
+            "en": "Look Up",
+            "ar": "ارفع عينك"
+          },
+          "text": {
+            "en": "Walk the old lanes and spot the wooden rawasheen on the houses. Count how many colors you see.",
+            "ar": "امشِ في الأزقة القديمة ولاحظ الرواشين الخشبية على البيوت. كم لونًا تشوف؟"
+          }
+        },
+        {
+          "title": {
+            "en": "Visit Bayt Nassif",
+            "ar": "زُر بيت نصيف"
+          },
+          "text": {
+            "en": "Find Bayt Nassif, one of Al-Balad’s best-known houses, and look at how it was built.",
+            "ar": "ابحث عن بيت نصيف، من أشهر بيوت البلد، وتأمّل طريقة بنائه."
+          }
+        },
+        {
+          "title": {
+            "en": "Keep the Moment",
+            "ar": "احفظ اللحظة"
+          },
+          "text": {
+            "en": "Take a photo of your favorite door or window. Next time, explore a lane you missed.",
+            "ar": "صوّر أكثر باب أو روشان أعجبك. في المرة القادمة استكشف زقاقًا فاتك."
+          }
+        }
+      ],
+      "place": {
+        "en": "Jeddah",
+        "ar": "جدة"
+      }
+    },
+    {
+      "id": "west5",
+      "region": "western",
+      "kind": "craft",
+      "minutes": 30,
+      "energy": "low",
+      "image": "CH5-Western",
+      "postmark": {
+        "title": {
+          "en": "ROSES",
+          "ar": "ورد"
+        },
+        "place": {
+          "en": "TAIF",
+          "ar": "الطائف"
+        }
+      },
+      "title": {
+        "en": "Make a Taif Rose Mist",
+        "ar": "اصنع رذاذ ورد طائفي"
+      },
+      "summary": {
+        "en": "Taif is famous for its roses, picked each spring for rose water and oil. Mix your own rose mist and give it a name.",
+        "ar": "الطائف مشهورة بوردها الذي يُقطف كل ربيع لماء الورد ودهنه. اخلط رذاذك الخاص وسمّه."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Gather Your Ingredients",
+            "ar": "جهّز المكونات"
+          },
+          "text": {
+            "en": "Get Taif rose water, distilled water and a clean spray bottle.",
+            "ar": "خذ ماء ورد طائفي، وماءً مقطّرًا، وبخاخة نظيفة."
+          }
+        },
+        {
+          "title": {
+            "en": "Find Your Blend",
+            "ar": "جد خلطتك"
+          },
+          "text": {
+            "en": "Try three mixes of rose water and distilled water, like 1 to 1, 1 to 2 and 1 to 3, and smell each one.",
+            "ar": "جرّب ثلاث خلطات من ماء الورد والماء المقطّر، مثل ١ إلى ١، و١ إلى ٢، و١ إلى ٣، وشمّ كل واحدة."
+          }
+        },
+        {
+          "title": {
+            "en": "Name It",
+            "ar": "سمّها"
+          },
+          "text": {
+            "en": "Pick the blend you like most, give it a name that matches how it feels, and write it on the bottle.",
+            "ar": "اختر الخلطة الأحب لك، وأعطها اسمًا يشبه إحساسها، واكتبه على البخاخة."
+          }
+        },
+        {
+          "title": {
+            "en": "Keep the Moment",
+            "ar": "احفظ اللحظة"
+          },
+          "text": {
+            "en": "Take a photo of your mist with its name. Next time, try adding a drop of rose oil.",
+            "ar": "صوّر رذاذك مع اسمه. في المرة القادمة جرّب إضافة قطرة من دهن الورد."
+          }
+        }
+      ]
+    },
+    {
+      "id": "north1",
+      "region": "northern",
+      "kind": "craft",
+      "minutes": 45,
+      "energy": "low",
+      "image": "CH1-Northren",
+      "postmark": {
+        "title": {
+          "en": "MISBAHA",
+          "ar": "مسبحة"
+        },
+        "place": {
+          "en": "NORTH",
+          "ar": "الشمال"
+        }
+      },
+      "title": {
+        "en": "Make a Traditional Misbaha",
+        "ar": "اصنع مسبحة تقليدية"
+      },
+      "summary": {
+        "en": "Create a traditional prayer bead strand using suitable beads and string.",
+        "ar": "اصنع مسبحة تقليدية بخرز وخيط مناسبين."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Prepare Your Materials",
+            "ar": "جهّز أدواتك"
+          },
+          "text": {
+            "en": "Gather 33 or 99 beads and a strong string. You can use traditional beads made from wood or stone, or ordinary craft beads if traditional materials are unavailable. Choose beads with holes large enough for your string.",
+            "ar": "جهّز ٣٣ أو ٩٩ خرزة وخيطًا متينًا. استخدم خرزًا تقليديًا من الخشب أو الحجر، أو خرز الحِرف العادي إن لم يتوفر التقليدي. واختر خرزًا ثقوبه تتسع لخيطك."
+          }
+        },
+        {
+          "title": {
+            "en": "Assemble Your Misbaha",
+            "ar": "اجمع مسبحتك"
+          },
+          "text": {
+            "en": "Arrange the beads in your preferred order, then thread them onto the string. Add any traditional separators or a decorative tassel if desired. Secure the ends firmly so the beads stay in place, and check that the strand is comfortable to hold and use.",
+            "ar": "رتّب الخرز بالترتيب الذي تحبه، ثم أدخله في الخيط. أضف فواصل تقليدية أو شرّابة إن أحببت. واربط الطرفين جيدًا حتى يثبت الخرز، وتأكد أن المسبحة مريحة في اليد."
+          }
+        },
+        {
+          "title": {
+            "en": "Record Your Achievement",
+            "ar": "وثّق إنجازك"
+          },
+          "text": {
+            "en": "Take a personal photo of your finished misbaha or write down what you enjoyed about making it. Try a different bead arrangement or decorative detail next time to develop your own style.",
+            "ar": "صوّر مسبحتك بعد أن تنتهي، أو اكتب ما استمتعت به في صنعها. وفي المرة القادمة جرّب ترتيبًا أو زخرفة مختلفة لتصنع أسلوبك الخاص."
+          }
+        }
+      ]
+    },
+    {
+      "id": "north2",
+      "region": "northern",
+      "kind": "craft",
+      "minutes": 60,
+      "energy": "low",
+      "image": "CH2-Northren",
+      "postmark": {
+        "title": {
+          "en": "SADU",
+          "ar": "سدو"
+        },
+        "place": {
+          "en": "NORTH",
+          "ar": "الشمال"
+        }
+      },
+      "title": {
+        "en": "Try Traditional Sadu Weaving",
+        "ar": "جرّب حياكة السدو التقليدية"
+      },
+      "summary": {
+        "en": "Create a small woven piece inspired by traditional Sadu patterns.",
+        "ar": "اصنع قطعة منسوجة صغيرة مستوحاة من نقوش السدو التقليدية."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Prepare Your Materials",
+            "ar": "جهّز أدواتك"
+          },
+          "text": {
+            "en": "Gather a small weaving loom, yarn or wool, and a weaving tool if available. You can use traditional weaving equipment to practise Sadu weaving, or use a simple cardboard loom. If these materials are unavailable, prepare coloured paper and scissors to create a paper design inspired by traditional Sadu patterns.",
+            "ar": "جهّز نولًا صغيرًا، وغزلًا أو صوفًا، وأداة نسج إن توفرت. يمكنك استخدام أدوات السدو التقليدية، أو نول بسيط من الكرتون. وإن لم تتوفر هذه الأدوات، جهّز ورقًا ملونًا ومقصًا لتصنع تصميمًا ورقيًا مستوحى من نقوش السدو."
+          }
+        },
+        {
+          "title": {
+            "en": "Start Weaving",
+            "ar": "ابدأ النسج"
+          },
+          "text": {
+            "en": "If you are using yarn and a loom: 1-Set up your loom by stretching several threads vertically from top to bottom. These are the base threads that hold your weaving together. 2-Take a separate piece of yarn and pass it horizontally over the first base thread, then under the next one. Continue alternating over and under until you reach the other side. 3-For the next row, reverse the pattern: pass the yarn under the first base thread, then over the next one. 4-Gently push each row close to the previous row so the threads sit neatly together, but do not pull too tightly. 5-Repeat these steps, changing yarn colours whenever you like, until you create a small woven piece inspired by traditional Sadu patterns. note: if you are using coloured paper cut several strips of coloured paper and apply the same steps",
+            "ar": "إن كنت تستخدم الغزل والنول:\n١- جهّز النول بشدّ عدة خيوط عمودية من الأعلى إلى الأسفل، وهي الخيوط الأساسية التي تمسك النسيج.\n٢- خذ خيطًا منفصلًا ومرّره أفقيًا فوق أول خيط أساسي، ثم تحت الذي يليه، وكرّر حتى تصل إلى الطرف الآخر.\n٣- في الصف التالي اعكس النمط: مرّر الخيط تحت أول خيط أساسي ثم فوق الذي يليه.\n٤- ادفع كل صف بلطف نحو الصف السابق حتى تتراص الخيوط، دون أن تشدّها كثيرًا.\n٥- كرّر الخطوات وغيّر ألوان الغزل متى شئت، حتى تصنع قطعة صغيرة مستوحاة من السدو.\nملاحظة: إن كنت تستخدم الورق الملون، قصّ منه عدة شرائط وطبّق الخطوات نفسها."
+          }
+        },
+        {
+          "title": {
+            "en": "Add Your Creative Touch",
+            "ar": "أضف لمستك"
+          },
+          "text": {
+            "en": "Finish your woven piece by securing the loose threads. Look at the pattern and colours you created, then consider how you could improve or expand the design. Keep your finished piece and take a personal photo to remember your work.",
+            "ar": "أنهِ قطعتك بتثبيت الخيوط السائبة. تأمّل النقش والألوان التي صنعتها، وفكّر كيف تطوّر التصميم أو توسّعه. واحتفظ بقطعتك وصوّرها لتتذكر عملك."
+          }
+        }
+      ]
+    },
+    {
+      "id": "north3",
+      "region": "northern",
+      "kind": "craft",
+      "minutes": 45,
+      "energy": "medium",
+      "image": "CH3-Northren",
+      "postmark": {
+        "title": {
+          "en": "CARVING",
+          "ar": "نحت"
+        },
+        "place": {
+          "en": "NORTH",
+          "ar": "الشمال"
+        }
+      },
+      "title": {
+        "en": "Create a Wooden Carving",
+        "ar": "انحت قطعة خشبية"
+      },
+      "summary": {
+        "en": "Practise basic wood carving by creating a simple decorative design.",
+        "ar": "تمرّن على أساسيات النحت على الخشب بصنع زخرفة بسيطة."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Prepare Your Tools",
+            "ar": "جهّز أدواتك"
+          },
+          "text": {
+            "en": "Prepare a small piece of soft wood, such as basswood, and a wood carving knife or beginner carving tool designed for carving. If you are new to wood carving, choose a beginner-friendly tool and follow its safety instructions. If you do not have carving tools or prefer a simpler option, use modelling clay and basic modelling tools to create a similar decorative design.",
+            "ar": "جهّز قطعة صغيرة من خشب ليّن مثل خشب الزيزفون، وسكين نحت أو أداة نحت للمبتدئين. وإن كنت جديدًا على النحت، اختر أداة مناسبة للمبتدئين واتبع تعليمات السلامة. وإن لم تتوفر أدوات النحت أو أردت خيارًا أبسط، استخدم صلصال التشكيل وأدواته لتصنع تصميمًا مشابهًا."
+          }
+        },
+        {
+          "title": {
+            "en": "Carve Your Design",
+            "ar": "انحت تصميمك"
+          },
+          "text": {
+            "en": "Choose a simple design, such as a leaf, a geometric shape, or a traditional pattern, and draw it on the wood. Carefully carve along the outline using your wood carving tool, following its safety instructions and keeping your hands away from the cutting path. If you are using modelling clay instead, shape the same design by pressing and forming the clay with your fingers or modelling tools.",
+            "ar": "اختر تصميمًا بسيطًا مثل ورقة شجر أو شكل هندسي أو نقش تقليدي، وارسمه على الخشب. ثم انحت على الخطوط بحذر باتباع تعليمات السلامة، وأبعد يديك عن مسار القطع. وإن كنت تستخدم الصلصال، شكّل التصميم نفسه بالضغط عليه بأصابعك أو بأدوات التشكيل."
+          }
+        },
+        {
+          "title": {
+            "en": "Finish Your Work",
+            "ar": "أنهِ عملك"
+          },
+          "text": {
+            "en": "Check the shape and details of your design, then finish the piece according to the materials and tools you used. Add suitable decorative details if you wish. Keep your finished carving and take a personal photo to record your progress.",
+            "ar": "راجع شكل التصميم وتفاصيله، ثم أنهِ القطعة بما يناسب المواد والأدوات التي استخدمتها. وأضف زخارف إن أحببت. واحتفظ بقطعتك وصوّرها لتوثّق تقدّمك."
+          }
+        }
+      ]
+    },
+    {
+      "id": "north4",
+      "region": "northern",
+      "kind": "outing",
+      "minutes": 45,
+      "energy": "medium",
+      "image": "CH4-Northren",
+      "postmark": {
+        "title": {
+          "en": "LINAH",
+          "ar": "لينة"
+        },
+        "place": {
+          "en": "N. BORDERS",
+          "ar": "الحدود الشمالية"
+        }
+      },
+      "title": {
+        "en": "Explore Linah Heritage Village",
+        "ar": "استكشف قرية لينة التراثية"
+      },
+      "summary": {
+        "en": "Walk around the heritage village and discover its traditional architecture.",
+        "ar": "تجوّل في القرية التراثية واكتشف عمارتها التقليدية."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Plan Your Visit",
+            "ar": "خطّط لزيارتك"
+          },
+          "text": {
+            "en": "Check the village location, visitor access, and any site instructions before travelling. Wear comfortable walking shoes, bring water, and prepare your phone or camera for personal documentation. Follow local guidance throughout your visit.",
+            "ar": "تأكد من موقع القرية وإمكانية دخول الزوار وتعليمات الموقع قبل أن تسافر. والبس حذاء مشي مريحًا، وخذ ماءً، وجهّز جوالك أو كاميرتك للتوثيق. واتبع الإرشادات المحلية طوال زيارتك."
+          }
+        },
+        {
+          "title": {
+            "en": "Explore the Village",
+            "ar": "استكشف القرية"
+          },
+          "text": {
+            "en": "Walk through the areas open to visitors and look closely at the traditional buildings, doors, walls, and other architectural details. Choose three details that interest you and notice how they differ. Stay on permitted paths and do not climb on or damage historic structures.",
+            "ar": "امشِ في الأماكن المفتوحة للزوار، وتأمّل المباني التقليدية وأبوابها وجدرانها وتفاصيلها المعمارية. اختر ثلاثة تفاصيل تهمّك ولاحظ الفرق بينها. والتزم بالممرات المسموحة، ولا تتسلق المباني التاريخية أو تؤذِها."
+          }
+        },
+        {
+          "title": {
+            "en": "Document Your Discovery",
+            "ar": "وثّق اكتشافك"
+          },
+          "text": {
+            "en": "Choose the architectural detail you found most interesting. Take a personal photo where photography is permitted, or write a short note describing what you noticed. Think about what makes the village different from modern places you have visited.",
+            "ar": "اختر التفصيل المعماري الأكثر إثارة لاهتمامك. صوّره حيث يُسمح بالتصوير، أو اكتب ملاحظة قصيرة عمّا لاحظته. وفكّر ما الذي يميّز القرية عن الأماكن الحديثة التي زرتها."
+          }
+        }
+      ],
+      "place": {
+        "en": "Linah, Northern Borders",
+        "ar": "لينة، الحدود الشمالية"
+      }
+    },
+    {
+      "id": "north5",
+      "region": "northern",
+      "kind": "outing",
+      "minutes": 40,
+      "energy": "medium",
+      "image": "CH5-Northren",
+      "postmark": {
+        "title": {
+          "en": "JUBBAH",
+          "ar": "جبة"
+        },
+        "place": {
+          "en": "HAIL",
+          "ar": "حائل"
+        }
+      },
+      "title": {
+        "en": "Discover the Rock Art of Jubbah",
+        "ar": "اكتشف نقوش جبة الصخرية"
+      },
+      "summary": {
+        "en": "Visit Jabal Umm Sinman and observe its ancient rock carvings.",
+        "ar": "زُر جبل أم سنمان وتأمّل نقوشه الصخرية القديمة."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Prepare for the Visit",
+            "ar": "استعد للزيارة"
+          },
+          "text": {
+            "en": "Check visitor access and site guidance before travelling to Jubbah. Wear comfortable shoes, bring water, and prepare your phone or camera if you wish to document your visit. Make sure you know which paths and viewing areas are permitted.",
+            "ar": "تحقق من إمكانية الدخول وإرشادات الموقع قبل أن تسافر إلى جبة. والبس حذاءً مريحًا، وخذ ماءً، وجهّز جوالك أو كاميرتك إن أردت التوثيق. وتأكد من الممرات ومناطق المشاهدة المسموحة."
+          }
+        },
+        {
+          "title": {
+            "en": "Observe the Rock Art",
+            "ar": "تأمّل النقوش"
+          },
+          "text": {
+            "en": "Follow the permitted visitor routes and look carefully at the ancient carvings and figures visible from the viewing areas. Notice the shapes, lines, and details, and choose one carving that interests you. Do not touch, mark, or damage the rock surfaces.",
+            "ar": "اتبع مسارات الزوار المسموحة، وتأمّل النقوش والرسوم القديمة الظاهرة من مناطق المشاهدة. لاحظ الأشكال والخطوط والتفاصيل، واختر نقشًا يهمّك. ولا تلمس أسطح الصخور أو تكتب عليها أو تؤذِها."
+          }
+        },
+        {
+          "title": {
+            "en": "Record Your Experience",
+            "ar": "سجّل تجربتك"
+          },
+          "text": {
+            "en": "Take a personal photo of the landscape or rock art where photography is permitted. You can also write down the detail that caught your attention and what you learned during the visit. Keep the photo or note for yourself as a record of completing the challenge.",
+            "ar": "صوّر المكان أو النقوش حيث يُسمح بالتصوير. ويمكنك أن تكتب التفصيل الذي لفت نظرك وما تعلمته في الزيارة. واحتفظ بالصورة أو الملاحظة لنفسك توثيقًا لإنجاز التحدي."
+          }
+        }
+      ],
+      "place": {
+        "en": "Jubbah, Hail",
+        "ar": "جبة، حائل"
+      }
+    },
+    {
+      "id": "north6",
+      "region": "western",
+      "kind": "outing",
+      "minutes": 40,
+      "energy": "low",
+      "image": "CH6-Northren",
+      "postmark": {
+        "title": {
+          "en": "ELEPHANT ROCK",
+          "ar": "جبل الفيل"
+        },
+        "place": {
+          "en": "ALULA",
+          "ar": "العلا"
+        }
+      },
+      "title": {
+        "en": "Discover Elephant Rock",
+        "ar": "اكتشف جبل الفيل"
+      },
+      "summary": {
+        "en": "Visit AlUla's famous Elephant Rock and explore its unique natural formation.",
+        "ar": "زُر جبل الفيل الشهير في العلا واكتشف تكوينه الطبيعي الفريد."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Prepare for Your Visit",
+            "ar": "استعد لزيارتك"
+          },
+          "text": {
+            "en": "Check the visiting hours and prepare comfortable walking shoes, water, and your phone or camera. Plan your visit around sunset if possible to enjoy the changing colours of the rock.",
+            "ar": "تحقق من أوقات الزيارة، وجهّز حذاء مشي مريحًا وماءً وجوالك أو كاميرتك. وإن أمكن، خطّط لزيارتك قرب الغروب لتستمتع بتغيّر ألوان الصخرة."
+          }
+        },
+        {
+          "title": {
+            "en": "Explore Elephant Rock",
+            "ar": "استكشف جبل الفيل"
+          },
+          "text": {
+            "en": "Walk through the designated visitor areas and observe the giant sandstone formation. Look closely at its shape and try to identify the elephant's head, trunk, and body. Notice the natural textures and colours of the rock, and explore different permitted viewing angles without climbing it.",
+            "ar": "امشِ في مناطق الزوار المحددة وتأمّل التكوين الرملي الضخم. انظر إلى شكله وحاول أن تجد رأس الفيل وخرطومه وجسمه. ولاحظ ملامس الصخرة وألوانها، وجرّب زوايا مشاهدة مسموحة دون أن تتسلقها."
+          }
+        },
+        {
+          "title": {
+            "en": "Capture Your Experience",
+            "ar": "التقط تجربتك"
+          },
+          "text": {
+            "en": "Choose your favourite viewing angle and take a personal photo of Elephant Rock. Try including the surrounding desert landscape or capturing the warm sunset colours. Keep the photo as a memory of your visit and add your own creative touch.",
+            "ar": "اختر زاويتك المفضلة وصوّر جبل الفيل. وحاول أن تُظهر الصحراء حوله أو ألوان الغروب الدافئة. واحتفظ بالصورة ذكرى لزيارتك بلمستك الخاصة."
+          }
+        }
+      ],
+      "place": {
+        "en": "AlUla",
+        "ar": "العلا"
+      }
+    },
+    {
+      "id": "north7",
+      "region": "western",
+      "kind": "outing",
+      "minutes": 45,
+      "energy": "low",
+      "image": "CH7-Northren",
+      "postmark": {
+        "title": {
+          "en": "MARAYA",
+          "ar": "مرايا"
+        },
+        "place": {
+          "en": "ALULA",
+          "ar": "العلا"
+        }
+      },
+      "title": {
+        "en": "Discover the Reflections of Maraya",
+        "ar": "اكتشف انعكاسات مرايا"
+      },
+      "summary": {
+        "en": "Visit Maraya in AlUla and discover how its mirrored walls reflect the surrounding desert landscape.",
+        "ar": "زُر مرايا في العلا واكتشف كيف تعكس جدرانها المرآتية الصحراء من حولها."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Prepare for Your Visit",
+            "ar": "استعد لزيارتك"
+          },
+          "text": {
+            "en": "Check the available visiting options and book a tour or other eligible experience before travelling to Maraya. Wear comfortable shoes and bring your phone or camera to capture the unique architecture and its reflections.",
+            "ar": "تحقق من خيارات الزيارة المتاحة، واحجز جولة أو تجربة مناسبة قبل أن تسافر إلى مرايا. والبس حذاءً مريحًا، وخذ جوالك أو كاميرتك لتلتقط عمارتها الفريدة وانعكاساتها."
+          }
+        },
+        {
+          "title": {
+            "en": "Explore the Reflections",
+            "ar": "استكشف الانعكاسات"
+          },
+          "text": {
+            "en": "Walk through the permitted visitor areas and observe how the mirrored walls reflect the surrounding mountains and desert. Look at the building from different allowed viewing angles and notice how the reflections change with your position and the sunlight.",
+            "ar": "امشِ في مناطق الزوار المسموحة، ولاحظ كيف تعكس الجدران المرآتية الجبال والصحراء حولها. انظر إلى المبنى من زوايا مسموحة مختلفة، ولاحظ كيف تتغير الانعكاسات بتغيّر مكانك وضوء الشمس."
+          }
+        },
+        {
+          "title": {
+            "en": "Capture Your Favourite Reflection",
+            "ar": "التقط انعكاسك المفضل"
+          },
+          "text": {
+            "en": "Choose the reflection that interests you most and take a personal photo where photography is permitted. Try capturing the building and the surrounding mountains together to show how they blend into one view. Keep the photo as a memory of your experience.",
+            "ar": "اختر الانعكاس الأجمل في نظرك، وصوّره حيث يُسمح بالتصوير. وحاول أن تجمع المبنى والجبال في صورة واحدة لتُظهر كيف يذوبان في منظر واحد. واحتفظ بالصورة ذكرى لتجربتك."
+          }
+        }
+      ],
+      "place": {
+        "en": "AlUla",
+        "ar": "العلا"
+      }
+    },
+    {
+      "id": "south1",
+      "region": "southern",
+      "kind": "craft",
+      "minutes": 45,
+      "energy": "low",
+      "image": "southStep1",
+      "postmark": {
+        "title": {
+          "en": "AL-QATT",
+          "ar": "القط"
+        },
+        "place": {
+          "en": "ASIR",
+          "ar": "عسير"
+        }
+      },
+      "title": {
+        "en": "Paint an Al-Qatt Pattern",
+        "ar": "ارسم نقشة من القط"
+      },
+      "summary": {
+        "en": "Discover Al-Qatt Al-Asiri art and its geometric patterns.",
+        "ar": "اكتشف فن القط العسيري ونقوشه الهندسية."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Find Your Inspiration",
+            "ar": "ابحث عن إلهامك"
+          },
+          "text": {
+            "en": "Explore examples of Al-Qatt Al-Asiri art and choose colors and shapes that inspire you.",
+            "ar": "تأمّل أمثلة من فن القط العسيري، واختر الألوان والأشكال التي تلهمك."
+          }
+        },
+        {
+          "title": {
+            "en": "Gather Your Materials",
+            "ar": "جهّز أدواتك"
+          },
+          "text": {
+            "en": "Choose a sketchbook page, canvas, wood, pottery, or a wall you have permission to paint. Gather a pencil, colors suited to your surface, and brushes if needed.",
+            "ar": "اختر صفحة كراسة، أو قماشًا، أو خشبًا، أو فخارًا، أو جدارًا مسموحًا لك برسمه. وجهّز قلم رصاص وألوانًا تناسب السطح، وفرشًا إن احتجت."
+          }
+        },
+        {
+          "title": {
+            "en": "Make It Your Own",
+            "ar": "اجعلها بلمستك"
+          },
+          "text": {
+            "en": "Start with simple shapes and lines inspired by Al-Qatt Al-Asiri, then add colors and details in your own way.",
+            "ar": "ابدأ بأشكال وخطوط بسيطة مستوحاة من القط العسيري، ثم أضف الألوان والتفاصيل بطريقتك."
+          }
+        },
+        {
+          "title": {
+            "en": "Add the Finishing Touches",
+            "ar": "اللمسات الأخيرة"
+          },
+          "text": {
+            "en": "Look over your work, add any final details, and let the colors dry if needed. If you would like, take a photo to remember your creation.",
+            "ar": "راجع عملك وأضف آخر التفاصيل، واترك الألوان تجف إن لزم. وإن أحببت، صوّر ما صنعته لتتذكره."
+          }
+        }
+      ],
+      "place": {
+        "en": "Asir",
+        "ar": "عسير"
+      }
+    },
+    {
+      "id": "al-soudah-walk",
+      "region": "southern",
+      "kind": "outing",
+      "minutes": 120,
+      "energy": "high",
+      "image": "step_southern_al_soudah_01",
+      "postmark": {
+        "title": {
+          "en": "AL-SOUDAH",
+          "ar": "السودة"
+        },
+        "place": {
+          "en": "ASIR",
+          "ar": "عسير"
+        }
+      },
+      "title": {
+        "en": "Hike Al-Soudah Park",
+        "ar": "امشِ في منتزه السودة"
+      },
+      "summary": {
+        "en": "Enjoy a gentle mountain walk and take in the scenery around Al-Soudah.",
+        "ar": "استمتع بمشية جبلية هادئة وتأمّل المناظر حول السودة."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Choose Your Walk",
+            "ar": "اختر مسارك"
+          },
+          "text": {
+            "en": "Browse Al-Soudah guided walks on Visit Saudi, or choose a designated walking area. Confirm the starting point, route difficulty, and any booking requirements with the provider. Save directions before leaving.",
+            "ar": "تصفّح جولات المشي في السودة على «روح السعودية»، أو اختر منطقة مشي مخصصة. تأكد من نقطة البداية وصعوبة المسار وأي حجز مطلوب مع المنظّم، واحفظ الاتجاهات قبل أن تخرج."
+          },
+          "link": "https://book.visitsaudi.com/product/9476cce4-697b-4787-9864-3e48f8666db1?locale=en"
+        },
+        {
+          "title": {
+            "en": "Get Ready",
+            "ar": "استعد"
+          },
+          "text": {
+            "en": "Check the weather and wear comfortable walking shoes. Bring water, sun protection, a charged phone, and an extra layer for cooler weather. Let someone know your route and return time.",
+            "ar": "تحقق من الطقس، والبس حذاء مشي مريحًا. خذ ماءً وواقيًا من الشمس وجوالًا مشحونًا وطبقة إضافية للجو البارد. وأخبر أحدًا بمسارك ووقت عودتك."
+          }
+        },
+        {
+          "title": {
+            "en": "Explore at Your Pace",
+            "ar": "استكشف على راحتك"
+          },
+          "text": {
+            "en": "Follow marked paths or your guide's directions, taking breaks whenever you like. Enjoy the mountain scenery from safe viewpoints and turn back if visibility or weather worsens.",
+            "ar": "اتبع المسارات المحددة أو إرشادات المرشد، وارتح متى شئت. استمتع بمناظر الجبال من نقاط مشاهدة آمنة، وارجع إذا ساء الجو أو قلّت الرؤية."
+          }
+        },
+        {
+          "title": {
+            "en": "Take It All In",
+            "ar": "تأمّل المكان"
+          },
+          "text": {
+            "en": "Pause somewhere safe to enjoy the view before heading back, leaving the area as you found it. If you would like, take a photo to remember your walk.",
+            "ar": "توقف في مكان آمن لتستمتع بالمنظر قبل العودة، واترك المكان كما وجدته. وإن أحببت، صوّر مشيتك لتتذكرها."
+          }
+        }
+      ],
+      "place": {
+        "en": "Al-Soudah, Asir",
+        "ar": "السودة، عسير"
+      }
+    },
+    {
+      "id": "rijal-almaa-walk",
+      "region": "southern",
+      "kind": "outing",
+      "minutes": 90,
+      "energy": "medium",
+      "image": "step_southern_rijal_almaa_01",
+      "postmark": {
+        "title": {
+          "en": "RIJAL ALMAA",
+          "ar": "رجال ألمع"
+        },
+        "place": {
+          "en": "ASIR",
+          "ar": "عسير"
+        }
+      },
+      "title": {
+        "en": "Walk Rijal Almaa Village",
+        "ar": "امشِ في قرية رجال ألمع"
+      },
+      "summary": {
+        "en": "Explore a village of stone towers trimmed with white quartz in a green valley.",
+        "ar": "استكشف قرية من الأبراج الحجرية المزيّنة بحجر المرو الأبيض في وادٍ أخضر."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Plan Your Village Visit",
+            "ar": "خطّط لزيارتك"
+          },
+          "text": {
+            "en": "Explore Rijal Heritage Village on Visit Saudi and save directions to the village. Confirm current opening hours and village or museum admission with the venue before traveling. Wear shoes with good grip and bring water.",
+            "ar": "تعرّف على قرية رجال ألمع التراثية في «روح السعودية» واحفظ الاتجاهات إليها. تأكد من أوقات الفتح ورسوم دخول القرية أو المتحف قبل أن تسافر. البس حذاءً ثابتًا وخذ معك ماءً."
+          },
+          "link": "https://www.visitsaudi.com/en/aseer/attractions/rijal-almaa-of-aseer"
+        },
+        {
+          "title": {
+            "en": "Wander Through the Heritage",
+            "ar": "تجوّل في التراث"
+          },
+          "text": {
+            "en": "Explore visitor lanes at your own pace, noticing stone towers, quartz details, and colorful doorways. If the museum is open, check its admission separately before entering.",
+            "ar": "استكشف الممرات المفتوحة للزوار على راحتك، ولاحظ الأبراج الحجرية وتفاصيل المرو والأبواب الملوّنة. وإن كان المتحف مفتوحًا، تأكد من رسوم دخوله قبل أن تدخل."
+          }
+        },
+        {
+          "title": {
+            "en": "Find Your Favorite Detail",
+            "ar": "جد تفصيلك المفضل"
+          },
+          "text": {
+            "en": "Pause by a building or decorative detail that catches your eye, keeping private spaces undisturbed. If you would like, take a photo where permitted to remember your visit.",
+            "ar": "توقف عند مبنى أو زخرفة لفتت نظرك، واحترم الأماكن الخاصة. وإن أحببت، صوّر حيث يُسمح بالتصوير لتتذكر زيارتك."
+          }
+        }
+      ],
+      "place": {
+        "en": "Rijal Almaa, Asir",
+        "ar": "رجال ألمع، عسير"
+      }
+    },
+    {
+      "id": "flower-crown",
+      "region": "southern",
+      "kind": "craft",
+      "minutes": 30,
+      "energy": "low",
+      "image": "step_southern_flower_crown_01",
+      "postmark": {
+        "title": {
+          "en": "CROWN",
+          "ar": "إكليل"
+        },
+        "place": {
+          "en": "AL-BAHA",
+          "ar": "الباحة"
+        }
+      },
+      "title": {
+        "en": "Weave a Flower Crown",
+        "ar": "اصنع إكليل ورد"
+      },
+      "summary": {
+        "en": "Weave a crown of herbs and flowers inspired by the floral headdresses of the southern highlands.",
+        "ar": "اصنع إكليلًا من الريحان والورد مستوحى من أكاليل الزهور في مرتفعات الجنوب."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Choose Your Flowers",
+            "ar": "اختر وردك"
+          },
+          "text": {
+            "en": "Pick purchased flowers, suitable greenery, or artificial stems in colors you love. Gather a headband or soft craft wire, floral tape, and scissors. Avoid plants that irritate your skin.",
+            "ar": "اختر وردًا مشترًى، أو نباتات خضراء مناسبة، أو ورودًا صناعية بألوان تحبها. وجهّز طوقًا للرأس أو سلكًا ليّنًا، وشريطًا لاصقًا للزهور، ومقصًا. وتجنّب النباتات التي تهيّج البشرة."
+          }
+        },
+        {
+          "title": {
+            "en": "Prepare a Comfortable Base",
+            "ar": "جهّز قاعدة مريحة"
+          },
+          "text": {
+            "en": "Use a ready-made headband or shape a wire loop to fit comfortably. Secure the join and cover all wire ends with floral tape.",
+            "ar": "استخدم طوقًا جاهزًا أو شكّل حلقة من السلك تناسب رأسك. ثبّت مكان الوصل وغطِّ أطراف السلك بالشريط."
+          }
+        },
+        {
+          "title": {
+            "en": "Build Your Design",
+            "ar": "ابنِ تصميمك"
+          },
+          "text": {
+            "en": "Arrange small bundles along the base and secure them with floral tape. Mix colors and textures, leaving your crown as simple or full as you like.",
+            "ar": "رتّب باقات صغيرة على القاعدة وثبّتها بالشريط. امزج الألوان والملامس، واجعل إكليلك بسيطًا أو كثيفًا كما تحب."
+          }
+        },
+        {
+          "title": {
+            "en": "Try Your Crown",
+            "ar": "جرّب إكليلك"
+          },
+          "text": {
+            "en": "Check that every stem and wire end is covered, then adjust the fit and enjoy your crown. If you would like, take a photo to remember your handmade design.",
+            "ar": "تأكد أن كل الأطراف مغطاة، ثم اضبط المقاس واستمتع بإكليلك. وإن أحببت، صوّره لتتذكر ما صنعته بيدك."
+          }
+        }
+      ],
+      "place": {
+        "en": "Al-Baha",
+        "ar": "الباحة"
+      }
+    },
+    {
+      "id": "khawlani-coffee",
+      "region": "southern",
+      "kind": "craft",
+      "minutes": 30,
+      "energy": "low",
+      "image": "step_southern_khawlani_coffee_01",
+      "postmark": {
+        "title": {
+          "en": "KHAWLANI",
+          "ar": "خولاني"
+        },
+        "place": {
+          "en": "JAZAN",
+          "ar": "جازان"
+        }
+      },
+      "title": {
+        "en": "Brew Khawlani Coffee",
+        "ar": "حضّر قهوة خولانية"
+      },
+      "summary": {
+        "en": "Brew coffee from beans grown on the terraces of Jazan’s mountains.",
+        "ar": "حضّر قهوة من بن يُزرع في مدرّجات جبال جازان."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Gather Your Coffee Kit",
+            "ar": "جهّز عدة القهوة"
+          },
+          "text": {
+            "en": "Choose roasted Khawlani coffee, ground for your brewing method. Gather water, a suitable pot or brewer, and cups. Use the coffee supplier's instructions for quantities and any optional spices.",
+            "ar": "اختر بنًّا خولانيًا محمّصًا ومطحونًا بما يناسب طريقة تحضيرك. وجهّز الماء ودلّة أو أداة تحضير مناسبة وفناجين. واتبع تعليمات المورّد في المقادير وأي بهارات تختارها."
+          }
+        },
+        {
+          "title": {
+            "en": "Brew It Your Way",
+            "ar": "حضّرها بطريقتك"
+          },
+          "text": {
+            "en": "Follow the supplier's recipe or a familiar family method, using the recommended heat and brewing time. Handle the hot pot carefully and enjoy the aroma as it brews.",
+            "ar": "اتبع وصفة المورّد أو طريقة عائلتك المعتادة، بالحرارة ووقت التحضير المناسبين. تعامل مع الدلّة الحارة بحذر، واستمتع برائحتها وهي تُحضَّر."
+          }
+        },
+        {
+          "title": {
+            "en": "Pour and Enjoy",
+            "ar": "صُبّ واستمتع"
+          },
+          "text": {
+            "en": "Pour carefully and take a moment to notice the aroma and flavor, on your own or with someone you love. If you would like, take a photo to remember your coffee moment.",
+            "ar": "صُبّ بهدوء وتأمّل الرائحة والطعم، وحدك أو مع من تحب. وإن أحببت، صوّر لحظة قهوتك لتتذكرها."
+          }
+        }
+      ],
+      "place": {
+        "en": "Jazan",
+        "ar": "جازان"
+      }
+    },
+    {
+      "id": "thee-ain-visit",
+      "region": "southern",
+      "kind": "outing",
+      "minutes": 90,
+      "energy": "medium",
+      "image": "step_southern_thee_ain_01",
+      "postmark": {
+        "title": {
+          "en": "THEE AIN",
+          "ar": "ذي عين"
+        },
+        "place": {
+          "en": "AL-BAHA",
+          "ar": "الباحة"
+        }
+      },
+      "title": {
+        "en": "Visit Thee Ain Village",
+        "ar": "زُر قرية ذي عين"
+      },
+      "summary": {
+        "en": "Explore the stone buildings and mountain setting of Thee Ain Village.",
+        "ar": "استكشف المباني الحجرية والطبيعة الجبلية لقرية ذي عين."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Prepare for Thee Ain",
+            "ar": "استعد لذي عين"
+          },
+          "text": {
+            "en": "Plan your visit to Thee Ain Village in Al-Makhwah. Bring water, sun protection, and shoes with good grip. When online, check the Heritage Commission visitor page for available visitor information and confirm current access before traveling.",
+            "ar": "خطّط لزيارة قرية ذي عين في المخواة. خذ ماءً وواقيًا من الشمس وحذاءً ثابتًا. وعندما تكون متصلًا بالإنترنت، راجع صفحة الزوار في هيئة التراث وتأكد من إمكانية الدخول قبل أن تسافر."
+          },
+          "link": "https://heritage.moc.gov.sa/Visitor-Center?id=1866567B1CAA44D784652400DABE1A9A"
+        },
+        {
+          "title": {
+            "en": "Explore the Stone Paths",
+            "ar": "استكشف الدروب الحجرية"
+          },
+          "text": {
+            "en": "Follow open visitor paths and take your time on the stone steps. Notice how the houses sit against the mountain, choosing a shorter route whenever you need a break.",
+            "ar": "اتبع الممرات المفتوحة للزوار وخذ وقتك على الدرج الحجري. لاحظ كيف تستند البيوت إلى الجبل، واختر طريقًا أقصر متى احتجت للراحة."
+          }
+        },
+        {
+          "title": {
+            "en": "Pause and Look Closer",
+            "ar": "توقف وتأمّل"
+          },
+          "text": {
+            "en": "From an open visitor area, enjoy the stone textures and surrounding landscape. Respect closed buildings and private farms. If you would like, take a photo where permitted to remember the village.",
+            "ar": "من منطقة مفتوحة للزوار، استمتع بملامس الحجر والطبيعة حولك. واحترم المباني المغلقة والمزارع الخاصة. وإن أحببت، صوّر حيث يُسمح بالتصوير لتتذكر القرية."
+          }
+        }
+      ],
+      "place": {
+        "en": "Thee Ain, Al-Baha",
+        "ar": "ذي عين، الباحة"
+      }
+    },
+    {
+      "id": "asiri-areekah",
+      "region": "southern",
+      "kind": "craft",
+      "minutes": 45,
+      "energy": "medium",
+      "image": "step_southern_asiri_areekah_01",
+      "postmark": {
+        "title": {
+          "en": "AREEKAH",
+          "ar": "عريكة"
+        },
+        "place": {
+          "en": "ASIR",
+          "ar": "عسير"
+        }
+      },
+      "title": {
+        "en": "Make Asiri Areekah",
+        "ar": "اصنع عريكة عسيرية"
+      },
+      "summary": {
+        "en": "Try preparing a comforting dish inspired by southern home cooking.",
+        "ar": "جرّب تحضير طبق دافئ مستوحى من المطبخ الجنوبي البيتي."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Choose Your Recipe",
+            "ar": "اختر وصفتك"
+          },
+          "text": {
+            "en": "Choose an Asiri Areekah recipe from a trusted cook or family member and read it through. Check the quantities, cooking method, and ingredients before starting.",
+            "ar": "اختر وصفة عريكة عسيرية من طبّاخ تثق به أو من أحد أهلك، واقرأها كاملة. وراجع المقادير وطريقة الطبخ والمكونات قبل أن تبدأ."
+          }
+        },
+        {
+          "title": {
+            "en": "Gather Your Ingredients",
+            "ar": "جهّز المكونات"
+          },
+          "text": {
+            "en": "Prepare the flour, dates, ghee or butter, and other ingredients your recipe calls for. Set out a mixing bowl, measuring tools, and the pan or baking dish it recommends.",
+            "ar": "جهّز الدقيق والتمر والسمن أو الزبدة وبقية مكونات وصفتك. وضع أمامك وعاء الخلط وأدوات القياس والقدر أو الصينية المطلوبة."
+          }
+        },
+        {
+          "title": {
+            "en": "Bring It Together",
+            "ar": "اجمعها معًا"
+          },
+          "text": {
+            "en": "Make and cook the dough as your recipe directs, then combine it with the remaining ingredients in the suggested order. Take care with hot cookware and adjust the texture gradually.",
+            "ar": "اعجن العجينة واطبخها كما تقول الوصفة، ثم اخلطها مع بقية المكونات بالترتيب المقترح. انتبه للأواني الحارة، واضبط القوام تدريجيًا."
+          }
+        },
+        {
+          "title": {
+            "en": "Serve Your Creation",
+            "ar": "قدّم طبقك"
+          },
+          "text": {
+            "en": "Serve with your chosen recipe's toppings and enjoy it warm, on your own or with others. If you would like, take a photo to remember your homemade Areekah.",
+            "ar": "قدّمها مع الإضافات التي في وصفتك، واستمتع بها دافئة، وحدك أو مع غيرك. وإن أحببت، صوّر عريكتك البيتية لتتذكرها."
+          }
+        }
+      ],
+      "place": {
+        "en": "Asir",
+        "ar": "عسير"
+      }
+    },
+    {
+      "id": "al-muftaha-walk",
+      "region": "southern",
+      "kind": "outing",
+      "minutes": 60,
+      "energy": "medium",
+      "image": "step_southern_al_muftaha_01",
+      "postmark": {
+        "title": {
+          "en": "AL-MUFTAHA",
+          "ar": "المفتاحة"
+        },
+        "place": {
+          "en": "ABHA",
+          "ar": "أبها"
+        }
+      },
+      "title": {
+        "en": "Walk Al-Muftaha Village",
+        "ar": "امشِ في قرية المفتاحة"
+      },
+      "summary": {
+        "en": "Take an unhurried walk inspired by the colours and creativity of Al-Muftaha.",
+        "ar": "مشية هادئة مستوحاة من ألوان المفتاحة وإبداعها."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Plan Your Art Walk",
+            "ar": "خطّط لجولتك الفنية"
+          },
+          "text": {
+            "en": "Check Al Muftaha on Visit Saudi and save directions to the village in Abha. Confirm which galleries or activities are open and whether they need separate tickets or bookings. Bring water and comfortable shoes.",
+            "ar": "تعرّف على المفتاحة في «روح السعودية» واحفظ الاتجاهات إلى القرية في أبها. تأكد أي المعارض والأنشطة مفتوحة، وهل تحتاج تذاكر أو حجزًا. وخذ ماءً وحذاءً مريحًا."
+          },
+          "link": "https://www.visitsaudi.com/en/aseer/attractions/almuftaha-village"
+        },
+        {
+          "title": {
+            "en": "Follow Your Curiosity",
+            "ar": "اتبع فضولك"
+          },
+          "text": {
+            "en": "Wander through areas open to visitors and notice the colors, architectural details, and any artwork on display. Step into a gallery if it is open and something catches your eye.",
+            "ar": "تجوّل في الأماكن المفتوحة للزوار، ولاحظ الألوان وتفاصيل العمارة والأعمال الفنية المعروضة. وادخل معرضًا إن كان مفتوحًا ولفت نظرك شيء فيه."
+          }
+        },
+        {
+          "title": {
+            "en": "Keep a Little Inspiration",
+            "ar": "احتفظ بقليل من الإلهام"
+          },
+          "text": {
+            "en": "Pause to enjoy a favorite detail or sketch a shape that inspires you. Follow each venue's photography rules; if permitted, take a photo to remember your visit.",
+            "ar": "توقف عند تفصيل تحبه، أو ارسم شكلًا ألهمك. والتزم بقواعد التصوير في كل مكان، وإن سُمح لك، صوّر لتتذكر زيارتك."
+          }
+        }
+      ],
+      "place": {
+        "en": "Al-Muftaha, Abha",
+        "ar": "المفتاحة، أبها"
+      }
+    }
+  ]
+}

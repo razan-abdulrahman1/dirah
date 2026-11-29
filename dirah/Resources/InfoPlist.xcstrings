@@ -1,0 +1,23 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "NSLocationWhenInUseUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dirah uses your location once to find your city. It isn't saved."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ديرة تستخدم موقعك مرة وحدة عشان تعرف مدينتك، وما ينحفظ."
+          }
+        }
+      }
+    }
+  }
+}
